@@ -1,27 +1,28 @@
-// #include <stdio.h>
-// #include <math.h>
+#include <stdio.h>
+#include <math.h>
 
-// int main() {
-//     int num , i ;
-//     printf("Enter a NUMBER : ");
-//     scanf("%d", &num);
-//     if (num == 1 ){
-//         printf("NOT PRIME\n");
-//         return 0;
-//     }
-//     for ( i = 2; i < sqrt(num); i++)
-//     {
-//         if(num%i == 0){
-//             printf("NOT PRIME\n");
-//         }
+int main() {
+    int num , i ;
+    printf("Enter a NUMBER : ");
+    scanf("%d", &num);
+    if (num == 1 ){
+        printf("NOT PRIME\n");
+        return 0;
+    }
+    for ( i = 2; i < sqrt(num); i++)
+    {
+        if(num%i == 0){
+            printf("NOT PRIME\n");
+                return 0;
+        }
         
         
         
-//     }
-//     printf("Prime\n");
+    }
+    printf("Prime\n");
     
-//     return 0;
-// }
+    return 0;
+}
 // #include <stdio.h>
 
 // int main() {
