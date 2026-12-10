@@ -1,6 +1,7 @@
 #include <stdio.h>
 void printarray(int a[],int n);
 void rev(int arr[], int n);
+void mulInArr(int a[] , int n );
 void printarray(int a[] , int n){
     for (int i = 0; i < n; i++)
     {
@@ -21,11 +22,19 @@ void rev(int arr[], int n)
     
     
 }
+void mulInArr(int a[] , int n){
+    for (int i = 0; i < n; i++)
+    {
+       printf("%d ",a[i] * i);
+    }
+    printf("\n");
+}
 int main()
 {
     int arr[] = {1, 2, 3, 4, 5, 6};
-    rev(arr, 6);
-    printarray(arr,6);
-    printarray(arr,6);
+    // rev(arr, 6);
+    // printarray(arr,6);
+    // printarray(arr,6);
+    mulInArr(arr, 6);
     return 0;
 }
